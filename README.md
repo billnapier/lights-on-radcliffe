@@ -31,17 +31,15 @@ git push -u origin main
 3. Select branch `main` and folder `/ (root)`, then click **Save**.
 4. Confirm **Custom domain** shows `www.lights-on-radcliffe.com` (read from `CNAME`).
 
-### 3. Update DNS in Namecheap
-In Namecheap → **Domain List → Manage → Advanced DNS** for `lights-on-radcliffe.com`:
+### 3. DNS (Managed on Cloudflare)
+Domain registration is at **Namecheap** with nameservers pointed to **Cloudflare** (`adi.ns.cloudflare.com`, `fred.ns.cloudflare.com`) for both `lights-on-radcliffe.com` and the short redirect domain `radxmas.com`:
 
-1. Replace the existing `www` CNAME (`ghs.googlehosted.com`) with:
-   - **Type:** `CNAME Record` | **Host:** `www` | **Value:** `billnapier.github.io.`
-2. Add apex `A` records so `lights-on-radcliffe.com` (without `www`) redirects to `www.lights-on-radcliffe.com`:
-   - `A` | `@` | `185.199.108.153`
-   - `A` | `@` | `185.199.109.153`
-   - `A` | `@` | `185.199.110.153`
-   - `A` | `@` | `185.199.111.153`
-3. Wait a few minutes for DNS propagation, then check **Enforce HTTPS** in GitHub Pages settings.
+- **`lights-on-radcliffe.com`:**
+  - `CNAME` | `www` | `billnapier.github.io`
+  - `A` | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - Keep Cloudflare SSL/TLS set to **Full (Strict)** when proxied (Orange Cloud), or use DNS-Only (Grey Cloud) so GitHub Pages manages HTTPS directly.
+- **`radxmas.com`:**
+  - Proxied (Orange Cloud) placeholder `A` records (`@` and `www` → `192.0.2.1`) + a Cloudflare **Redirect Rule** (`All incoming requests` → `301` to `https://www.lights-on-radcliffe.com/`) so both HTTP and HTTPS redirect cleanly.
 
 ### 4. Apply the Matching Remote Falcon Template
 1. Open the **Remote Falcon Control Panel → Viewer Page**.
