@@ -4,7 +4,7 @@ Static website for [www.lights-on-radcliffe.com](https://www.lights-on-radcliffe
 
 ## Structure
 
-- `index.html` — Main show page (88.3 FM, show hours, "Pick a Song" CTA, Second Harvest Food Bank donation link, 8 YouTube sequence videos, Google Maps directions)
+- `index.html` — Main show page (88.3 FM, show hours, "Pick a Song" CTA, Second Harvest Food Bank donation link, 12 YouTube sequence videos & 2026 playlist link, Google Maps directions)
 - `request/index.html` — Dedicated full-height embedded Remote Falcon song picker (`https://lightsonradcliffe.remotefalcon.com/remote-falcon`)
 - `how/index.html` — Hardware, software, and props breakdown
 - `blog/index.html` — Seasonal build notes and updates

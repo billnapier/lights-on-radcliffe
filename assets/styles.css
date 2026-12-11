@@ -189,6 +189,19 @@ section[id] {
   max-width: 640px;
 }
 
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.section-header .section-sub {
+  margin-bottom: 0;
+}
+
 /* ==================== HERO ==================== */
 .hero {
   position: relative;
