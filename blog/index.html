@@ -48,6 +48,65 @@
     <section class="section">
       <div class="container prose">
         <article class="blog-post">
+          <span class="blog-date">December 10, 2026</span>
+          <h2>Sequencing a 4,400-Pixel Light Show with Antigravity (AGY) &amp; Gemini 4 Neon</h2>
+          <p>
+            Anyone who has ever sequenced a holiday light show in xLights knows the dirty secret of the hobby: hanging
+            the lights takes a weekend, but choreographing a single 3-minute song by hand can easily eat 15–20 hours of
+            clicking around on a timeline. This year I also added a massive <strong>48×50 Garage Seed Pixel Matrix</strong>
+            (2,400 new pixels—more than doubling the show to <strong>4,410 addressable RGB pixels</strong> across 41
+            universes!), which meant a whole new giant canvas to animate.
+          </p>
+          <p>
+            So for the 2026 season, I tried something completely different: pairing up with
+            <strong>Google Antigravity (AGY)</strong> powered by <strong>Gemini 4 Neon</strong> directly inside my
+            xLights show directory. Because xLights layouts (<code>xlights_rgbeffects.xml</code>) and sequences
+            (<code>.xsq</code>) are XML under the hood—and Falcon Player (FPP) has a clean REST API—AGY could read my
+            exact house layout, analyze the MP3 audio, generate pixel art, and write native xLights sequences right
+            alongside me.
+          </p>
+          <p>Here's how AGY and Gemini 4 Neon helped pull off the 2026 show:</p>
+          <ul>
+            <li>
+              <strong>100% of the 48×50 Pixel Matrix animations:</strong> Every animation on the new 2,400-pixel garage
+              matrix was built with AGY and Gemini 4 Neon—including full disco choreography for
+              <a href="https://youtu.be/S5TU7bxkF9Y" target="_blank" rel="noopener"><em>Disco Santa</em></a>,
+              a custom pixel-art singing Sia face and candy-cane visuals for
+              <a href="https://youtu.be/NoPDzSgYXFE" target="_blank" rel="noopener"><em>Candy Cane Lane</em></a>,
+              a holiday storybook show for
+              <a href="https://youtu.be/5VtRzlgbPaQ" target="_blank" rel="noopener"><em>All I Want for Christmas</em></a>,
+              singing Chipmunk matrix faces, a custom 48×50 wiring-test sequence, and even a hybrid falling-snow +
+              FPP Pixel Overlay slideshow (with crisp low-res pixel fonts and dimmed-white QR codes) between main songs.
+            </li>
+            <li>
+              <strong>Tightening &amp; fixing my hand-curated sequences:</strong> Over the years, small timing drifts,
+              off-beat transitions, dark gaps on the "Tune to 88.3" radio sign, and minor lyric-sync glitches had crept
+              into my older hand-built sequences. We built a reusable <em>tightener</em> workflow that audits each
+              <code>.xsq</code> against the real audio beat grid and fixes timing, alignment, and small mistakes—while
+              carefully preserving my original choreography—across <em>Candy Cane Lane</em>,
+              <em>Raining Tacos (On Christmas Eve)</em> (plus upgraded taco and bell graphics on the trees!),
+              <em>All I Want for Christmas</em>, <em>Disco Santa</em>, <em>The Chipmunk Song</em>, and the
+              static-with-music tracks.
+            </li>
+            <li>
+              <strong>Custom sequences for new music this year:</strong> For brand-new additions to the 2026 lineup like
+              <a href="https://youtu.be/t9AQ2R4ZMI8" target="_blank" rel="noopener"><em>Wrap Me Up</em></a>, AGY
+              analyzed the song's beats, bars, energy curve, and vocal phoneme timing (using Whisper + a pronunciation
+              dictionary for lip-sync!), generated a custom 48×50 singing Gift Box face, and choreographed the entire
+              yard from scratch.
+            </li>
+          </ul>
+          <p>
+            You can check out all 12 songs from this year's show right on the
+            <a href="../#videos">Home page</a> or watch the
+            <a href="https://www.youtube.com/playlist?list=PLQBs2nzao26Y" target="_blank" rel="noopener">full 2026 YouTube playlist</a>—and
+            if you're curious about the hardware behind all 4,400+ pixels, head over to the updated
+            <a href="../how/">How?</a> page. (And yes, AGY even helped organize the YouTube uploads, rebuild this
+            website, and draft this post!)
+          </p>
+        </article>
+
+        <article class="blog-post">
           <span class="blog-date">November 26, 2026</span>
           <h2>Interactive Song Requests (Remote Falcon) &amp; a Brand-New Website</h2>
           <p>
